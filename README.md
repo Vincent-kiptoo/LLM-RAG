@@ -34,21 +34,27 @@ By working through this project, you will learn to:
 
 ### Prerequisites
 
-- Python 3.10 or later
+- Python 3.14
+- [uv](https://docs.astral.sh/uv/)
 - Basic Python and command-line experience
-- An API key for a compatible language model provider if you run LLM examples
+- An API key for a compatible language model provider when running LLM examples
 
-The initial exercises can focus on document preparation and search before adding an LLM API.
+### Install and run
 
-### Create a local environment
-
-This repository is a learning project. As code and exercises are added, follow their module-specific instructions. A typical starting setup using [uv](https://docs.astral.sh/uv/) is:
+The repository pins Python 3.14 in `.python-version` and declares its dependencies in `pyproject.toml`. From the repository root, sync the environment and launch the notebook server:
 
 ```bash
-uv init
-uv add requests minsearch openai jupyter python-dotenv
+uv sync
 uv run jupyter notebook
 ```
+
+The scaffold also provides a console command:
+
+```bash
+uv run introduction-to-rag
+```
+
+It currently prints a greeting; the learning exercises and RAG pipeline can be added as the project develops.
 
 Create a `.env` file for your provider credentials when needed:
 

@@ -1,0 +1,23 @@
+[project]
+name = "introduction-to-rag"
+version = "0.1.0"
+description = "A hands-on introduction to retrieval-augmented generation"
+readme = "README.md"
+authors = [
+    { name = "DataFlix-KE", email = "vinceclinton2232@gmail.com" }
+]
+requires-python = ">=3.14,<3.15"
+dependencies = [
+    "jupyter>=1.1.1",
+    "minsearch>=0.2.0",
+    "openai>=3.74.1",
+    "python-dotenv>=1.2.4",
+    "requests>=2.34.2",
+]
+
+[project.scripts]
+introduction-to-rag = "introduction_to_rag:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
