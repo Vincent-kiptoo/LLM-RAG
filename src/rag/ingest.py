@@ -19,7 +19,7 @@ def load_faq_data() -> list[str] | None:
         course_data = course_response.json()
         documents.extend(course_data)
 
-        return documents
+    return documents
 
 def build_index(documents):
     """Accepts the documents and builds a searchable index"""
